@@ -62,5 +62,8 @@
 |:-----------------------------:|:-----------------------------------------:|:---------------------:|:---------:|
 |                               |                                           |                       |Submit 1.26 conformance results to cncf|
 |                               |                                           |                       |Finish RHEL 8.7 and RHEL 9 validations|
-|                               |                                           |                       |Progress in nightly automation report view|
+|                               |                                           |                       |Progress in rke2 e2e nightly automation|
+|                               |                                           |                       |Progress in nightly report views|
+|                               |                                           |                       |Update amis and versions in Jenkins jobs|
 |                               |                                           |                       |Progress in rke2 service restart automation|
+|                               |                                           |                       |          |
