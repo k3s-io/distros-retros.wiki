@@ -60,7 +60,7 @@
 
 | Tooling (*Nikolai and Brian*) | Customer Requestions/Escalations (*Brad*) | Networking (*Manuel*) | QA (*Max*)|
 |:-----------------------------:|:-----------------------------------------:|:---------------------:|:---------:|
-| Resolve k3s automation issues and enhancements observed during the December 2022 Release. Continue with  OpDom deploy focusing on using AWS BEanstalk and RDS. OpDom RKE2 Release steps / automation                             |                                           |                       |Submit 1.26 conformance results to cncf|
+| Resolve k3s automation issues and enhancements observed during the December 2022 Release. Continue with  OpDom deploy focusing on using AWS BEanstalk and RDS. OpDom RKE2 Release steps / automation . Version utility work.                           |                                           |                       |Submit 1.26 conformance results to cncf|
 |                               |                                           |                       |Finish RHEL 8.7 and RHEL 9 validations|
 |                               |                                           |                       |Progress in rke2 e2e nightly automation|
 |                               |                                           |                       |Progress in nightly report views|
