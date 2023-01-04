@@ -40,24 +40,27 @@
 
 |               | Code Freeze | Release Date | Release Captain | QA Automation Captain | QA Release Captain |
 |:-------------:|:-----------:|:------------:|:---------------:|:---------------------:|:------------------:|
-| v1.23.16+k3s1 | 1/13/23     |  1/25/23     |  Brooks         |                       |                    |
-| v1.24.10+k3s1 | 1/13/23     |  1/25/23     |  Brooks         |                       |                    |
-| v1.25.6+k3s1  | 1/13/23     |  1/25/23     |  Brooks         |                       |                    |
-| v1.26.1+k3s1  | 1/13/23     |  1/25/23     |  Brooks         |                       |                    |
+| v1.23.16+k3s1 | 1/13/23     |  1/25/23     |  Brooks         |         MD            |        Bryan       |
+| v1.24.10+k3s1 | 1/13/23     |  1/25/23     |  Brooks         |         MD            |        Bryan       |
+| v1.25.6+k3s1  | 1/13/23     |  1/25/23     |  Brooks         |         MD            |        Bryan       |
+| v1.26.1+k3s1  | 1/13/23     |  1/25/23     |  Brooks         |         MD            |        Bryan       |
 
 
 #### Upcoming Releases (rke2)
 
 |               | Code Freeze | Release Date | Release Captain | QA Automation Captain | QA Release Captain |
 |:-------------:|:-----------:|:------------:|:---------------:|:---------------------:|:------------------:|
-| v1.23.16+rke2r1 | 1/13/23   |  1/26/23     |  Brian          |                       |                    |
-| v1.24.10+rke2r1 | 1/13/23   |  1/26/23     |  Brian          |                       |                    |
-| v1.25.6+rke2r1  | 1/13/23   |  1/26/23     |  Brian          |                       |                    |
-| v1.26.1+rke2r1  | 1/13/23   |  1/26/23     |  Brian          |                       |                    |
+| v1.23.16+rke2r1 | 1/13/23   |  1/26/23     |  Brian          |         MD            |        Bryan       |
+| v1.24.10+rke2r1 | 1/13/23   |  1/26/23     |  Brian          |         MD            |        Bryan       |
+| v1.25.6+rke2r1  | 1/13/23   |  1/26/23     |  Brian          |         MD            |        Bryan       |
+| v1.26.1+rke2r1  | 1/13/23   |  1/26/23     |  Brian          |         MD            |        Bryan       |
 
 
 #### Goals this sprint
 
 | Tooling (*Nikolai and Brian*) | Customer Requestions/Escalations (*Brad*) | Networking (*Manuel*) | QA (*Max*)|
 |:-----------------------------:|:-----------------------------------------:|:---------------------:|:---------:|
-|                               |                                           |                       |           |
+|                               |                                           |                       |Submit 1.26 conformance results to cncf|
+|                               |                                           |                       |Finish RHEL 8.7 and RHEL 9 validations|
+|                               |                                           |                       |Progress in nightly automation report view|
+|                               |                                           |                       |Progress in rke2 service restart automation|
