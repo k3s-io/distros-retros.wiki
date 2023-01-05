@@ -66,4 +66,4 @@
 |                               |Add support for ephemeral agent join tokens (kubeadm tokens with ttl) |dual-stack whereabouts |Progress in nightly report views|
 |                               |Fix etcd snapshot configmap save race between nodes |few JIRA tickets      |Update amis and versions in Jenkins jobs|
 |                               |Misc community/quality-of-life PRs |                       |Progress in rke2 service restart automation|
-|                               |                                           |                       |          |
+|                               |                                           |                       |Explore feasibility for Windows Airgap automation          |
