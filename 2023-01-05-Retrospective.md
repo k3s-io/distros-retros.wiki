@@ -1,6 +1,6 @@
 # 2023-01-05 Retrospective
 
-## Agenda
+### Agenda
 
 1. Go over previous action items and update accordingly. 
 2. Give the team a few minutes to provide any input on the four(4) panel questions.
@@ -106,15 +106,68 @@ Backports discussion...
 |                               |Misc community/quality-of-life PRs |                       |Progress in rke2 service restart automation|
 |                               |                                           |                       |Explore feasibility for Windows Airgap automation          |
 
-### Issues bumped from previous releases
+## Issues bumped from previous releases
 
-#### 1.23.16
-[4023](https://github.com/k3s-io/k3s/issues/4023)
+### 1.23.16
+#### K3s
+- [Node deleted from etcd cluster rejoins if it was the leader when using k3s service #4023](https://github.com/k3s-io/k3s/issues/4023)
 
-#### 1.24.10
+#### RKE2
+- [When starting rke2 server from command line selinux context is applied incorrectly #2893](https://github.com/rancher/rke2/milestone/135)
+- [On SLES with rpm method and selinux in enforcing mode installation aborts while rke2-selinux rpm is installed #2898](https://github.com/rancher/rke2/issues/2898)
+- [[Backport release-1.23] Revisit and document RKE2 static pod resource requests #3102](https://github.com/rancher/rke2/issues/3102)
+- [[Release 1.23] Update cilium chart to support IPv6 only config #3066](https://github.com/rancher/rke2/issues/3066)
+- [[release-1.23] Cannot join nodes back after cluster-reset when not restoring from snapshot #2857](https://github.com/rancher/rke2/issues/2857)
 
+### 1.24.10
+#### K3s
+- ["Using Docker as the Container Runtime" documentation seems out of date #5910](https://github.com/k3s-io/k3s/issues/5910)
+- [While running e2e test using Vagrantfile with hardened cluster, kube-apiserver arg should be set to server nodes only #5866](https://github.com/k3s-io/k3s/issues/5866)
+- [Add Integration Test for all server/agent flags #6057](https://github.com/k3s-io/k3s/issues/6057)
+- [[Epic] Integration/e2e test additions | September 2022 #6070](https://github.com/k3s-io/k3s/issues/6070)
+- [Add E2E Test around private registry #6062](https://github.com/k3s-io/k3s/issues/6062)
+- [Document changes to hardened environment on v1.23 and v1.24 #6293](https://github.com/k3s-io/k3s/issues/6293)
 
-#### 1.25.6
+#### RKE2
+- [Revisit and document RKE2 static pod resource requests #2885](https://github.com/rancher/rke2/issues/2885)
+- [Add rke2 containerd or import sub commands #3171](https://github.com/rancher/rke2/issues/3171)
+- [Update cilium chart to support IPv6 only config #3065](https://github.com/rancher/rke2/issues/3065)
+- [Cannot join nodes back after cluster-reset when not restoring from snapshot #2991](https://github.com/rancher/rke2/issues/2991)
+- [Include seccomp annotation on PSP on upgrade #3475](https://github.com/rancher/rke2/issues/3475)
 
+### 1.25.6
+#### K3s
+- [Upgrading k3s leaves orphaned replicasets? #5056](https://github.com/k3s-io/k3s/issues/5056)
+- [Expand Integration Test for Longhorn storage #6061](https://github.com/k3s-io/k3s/issues/6061)
+- [k3s certificate rotate doesn't fully respect data_dir #6204](https://github.com/k3s-io/k3s/issues/6204)
+- [Update nightly tests to run from commits on specified branches #6059](https://github.com/k3s-io/k3s/issues/6059)
+- [Audit all k3s repositories to ensure the core team members get alerted to PRs #6515](https://github.com/k3s-io/k3s/issues/6515)
+- [Add Integration Tests for individual server/agent flags #6056](https://github.com/k3s-io/k3s/issues/6056)
+- [Validate RHEL 9 #6613](https://github.com/k3s-io/k3s/issues/6613)
+- [Problem enabling proxy protocol on traefik using HelmChartConfig #6331](https://github.com/k3s-io/k3s/issues/6331)
 
-#### 1.26.1
+#### RKE2
+- [Validate v1.25.0 in rancher #3329](https://github.com/rancher/rke2/issues/3329)
+- [SLE-BCI Image Audit #3564](https://github.com/rancher/rke2/issues/3564)
+- [Audit all rke2 repositories to ensure the core team members get alerted to PRs #3565](https://github.com/rancher/rke2/issues/3565)
+- [vSphere CSI chart does not allow enabling topology support #3468](https://github.com/rancher/rke2/issues/3468)
+
+### 1.26.1
+#### K3s
+- [Stop using legacy iptables for svclb pods #6649](https://github.com/k3s-io/k3s/issues/6649)
+- [[Epic] Remove Deprecated Flags from K3s #5940](https://github.com/k3s-io/k3s/issues/5940)
+- [Database returns: Duplicate entry '2147483647' for key 'PRIMARY' #6176](https://github.com/k3s-io/k3s/issues/6176)
+- [Test to modify the server time rolling update ca certificate, ca certificate can not be updated #5147](https://github.com/k3s-io/k3s/issues/5147)
+- [Update k3s cluster creation automation for sle micro #6355](https://github.com/k3s-io/k3s/issues/6355)
+- [Consolidate all flannel flags into one #6441](https://github.com/k3s-io/k3s/issues/6441)
+- [Flannel using new CNI API to support Discontiguous Cluster CIDR #6443](https://github.com/k3s-io/k3s/issues/6443)
+- [Consider including the snapshot controller + related resources as part of k3s #2865](https://github.com/k3s-io/k3s/issues/2865)
+
+#### RKE2
+- [etcd snapshot cleanup fails if node name changes #3714](https://github.com/rancher/rke2/issues/3714)
+- [Bundle K8s Volume Snapshot feature dependencies #2563](https://github.com/rancher/rke2/issues/2563)
+- [After Upgrading to 1.24.7, apply HelmChartConfig failed #3522](https://github.com/rancher/rke2/issues/3522)
+- [Need to document steps for manual CA certificate generation / rotation #541](https://github.com/rancher/rke2/issues/541)
+- [rke2-uninstall.ps1 ctr failed to dial timeout #3712](https://github.com/rancher/rke2/issues/3712)
+- [Fix checksum warning when installing via local tarball #889](https://github.com/rancher/rke2/issues/889)
+- [Etcd snapshots failing occasionally on ConfigMap update stage #3736](https://github.com/rancher/rke2/issues/3736)
