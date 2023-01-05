@@ -61,7 +61,7 @@
 | Tooling (*Nikolai and Brian*) | Customer Requests/Escalations (*Brad*) | Networking (*Manuel*) | QA (*Max*)|
 |:-----------------------------:|:-----------------------------------------:|:---------------------:|:---------:|
 | Resolve k3s automation issues and enhancements observed during the December 2022 Release. Continue with  OpDom deploy focusing on using AWS BEanstalk and RDS. OpDom RKE2 Release steps / automation . Version utility work.                           |Update vsphere and harvester charts |                       |Submit 1.26 conformance results to cncf|
-|                               |Fix wharfie/go-containerregistry DNS failover timeout issue |Multicidr in k3s 1.26  |Finish RHEL 8.7 and RHEL 9 validations|
+|                               |Fix wharfie/go-containerregistry DNS failover timeout issue |Multicidr in k3s 1.26  |Finish RHEL 9 validations|
 |                               |Add support for externally signing/renewing/rotating CA certs |Use k3s for flannel CI |Progress in rke2 e2e nightly automation|
 |                               |Add support for ephemeral agent join tokens (kubeadm tokens with ttl) |dual-stack whereabouts |Progress in nightly report views|
 |                               |Fix etcd snapshot configmap save race between nodes |few JIRA tickets      |Update amis and versions in Jenkins jobs|
