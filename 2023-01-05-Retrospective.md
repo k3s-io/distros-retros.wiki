@@ -71,6 +71,7 @@ Backports discussion...
 - **Caroline**: Set up a meeting for issue review weekly on Mondays
 - **Chris**: Talk about scoping for future work at next Design Meeting
 - **Caroline**: Shadow QA for next release
+- Team: Set aside a time to discuss Incident Response for r2 releases
 
 
 
