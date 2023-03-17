@@ -2,11 +2,13 @@
 
 ### Agenda
 
-1. Go over previous action items and update accordingly. 
-2. Give the team a few minutes to provide any input on the four(4) panel questions.
-3. Go over the four(4) panel questions with the team
+1. Please take the health check survey if you haven't already: https://teamhealthcheck.io/poll/answer/667e4br
+2. Team health check results https://teamhealthcheck.io/poll/result/667e4br
+2. Go over previous action items and update accordingly. 
+3. Give the team a few minutes to provide any input on the four(4) panel questions.
+4. Go over the four(4) panel questions with the team
 
-### Date: 01-05-2023
+### Date: 03-17-2023
 ### Participants:
 
 
