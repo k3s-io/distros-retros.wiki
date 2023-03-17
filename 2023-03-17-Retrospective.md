@@ -16,8 +16,11 @@
 ✅ ❌
 
 ✅ **Caroline**: Set up a meeting for issue review weekly on Mondays
+
 ❌ **Chris**: Talk about scoping for future work at next Design Meeting
+
 ✅ **Caroline**: Shadow QA for next release
+
 ❌ Team: Set aside a time to discuss Incident Response for r2 releases
 
 
@@ -64,12 +67,20 @@ Documentation bug discussion...
 
 #### ⭐️ Shoutouts ⭐️
 ⭐️ Justin for helping multiple team members with necessary accesses to validate issues by setting them up with a Zerotier solution
+
 ⭐️ Esteban for getting his first automation PRs out in both k3s and rke2 AND helping validate multiple issues for the team during a hectic release schedule where he was meant to only have to focus on automation
+
+
 ⭐️ Fran for getting an enhancement PR out to simplify running our automation for rke2 within his first 5 weeks here
+
 ⭐️ MD, Justin, Bryan, and Esteban for outstanding teamwork during Feb patch validations while multiple members were on PTO, sick, blocked by ISP issues, etc.
+
 ⭐️ Derek for getting e2e drone testing landed!
+
 ⭐️ Matt for getting the droneignore stuff in
+
 ⭐️ Brooks, Luis, and Werner for their contributions to Opdom
+
 ⭐️ Brooks for a new Longhorn integration test!
 
 ### Next Steps
