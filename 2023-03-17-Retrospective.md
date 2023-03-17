@@ -40,7 +40,7 @@
 
 ### What processes need to change?
 
-- 
+- When should a "documentation bug" block a release?
 
 ### What would you like to see in future iterations? 
 
@@ -48,7 +48,10 @@
 
 
 #### ⭐️ Shoutouts ⭐️
-⭐️ 
+⭐️ Justin for helping multiple team members with necessary accesses to validate issues by setting them up with a Zerotier solution
+⭐️ Esteban for getting his first automation PRs out in both k3s and rke2 AND helping validate multiple issues for the team during a hectic release schedule where he was meant to only have to focus on automation
+⭐️ Fran for getting an enhancement PR out to simplify running our automation for rke2 within his first 5 weeks here
+⭐️ MD, Justin, Bryan, and Esteban for outstanding teamwork during Feb patch validations while multiple members were on PTO, sick, blocked by ISP issues, etc.
 
 ### Next Steps
 
@@ -97,6 +100,8 @@
 * work on moving SR-IOV out of 'experimental' status
 
 ### QA (*Max*)
+* Get March releases out
+* More automation for patch release checks
 
 
 ## Issues bumped from previous releases
