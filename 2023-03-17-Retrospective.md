@@ -114,7 +114,8 @@ Documentation bug discussion...
 * Team build out
 
 ### Customer Requests/Escalations (*Brad*)
-
+* SUC updates
+* Some minor bug fixes
 
 ### Testing and Docs (*Derek*)
 * Backporting E2E Drone work to release branches
