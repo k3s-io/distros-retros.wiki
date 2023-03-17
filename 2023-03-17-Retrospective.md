@@ -95,6 +95,9 @@
 
 ### Customer Requests/Escalations (*Brad*)
 
+### Testing and Docs (*Derek*)
+* Backporting E2E Drone work to release branches
+* Rerunning K3s Resource Profiling with latest v1.26
 
 ### Networking (*Roberto and Thomas*)
 * work on moving SR-IOV out of 'experimental' status
