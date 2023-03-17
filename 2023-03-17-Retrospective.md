@@ -87,7 +87,10 @@
 * Team build out
 
 ### Customer Requests/Escalations (*Brad*)
-
+* SUC improvements
+* Fix for EL7 iptables issue
+* Custom CA certs, CA cert rotation, and bootstrap token docs for RKE2
+* Deploy controller (manifests dir) filename handling improvements
 
 ### Networking (*Roberto and Thomas*)
 * work on moving SR-IOV out of 'experimental' status
