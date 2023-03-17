@@ -88,7 +88,7 @@
 
 
 ### Networking (*Roberto and Thomas*)
-
+* work on moving SR-IOV out of 'experimental' status
 
 ### QA (*Max*)
 
