@@ -83,14 +83,15 @@
 
 ### Tooling (*Brian*)
 * Prepping for ECM Distro Tools Demo (hopefully next week)
-* OpDom UI and backend enhancements with a focus on usability by next month. Initial preview (for RKE2/K3s releases) in May. CLI updates. 
+* OpDom UI and backend enhancements with a focus on usability by next month. Initial preview (for RKE2/K3s releases) in May.  
+    * RBAC
+    * QA Dashboard
+    * K3s Release Steps integreeation
+    * CLI Updates
 * Team build out
 
 ### Customer Requests/Escalations (*Brad*)
-* SUC improvements
-* Fix for EL7 iptables issue
-* Custom CA certs, CA cert rotation, and bootstrap token docs for RKE2
-* Deploy controller (manifests dir) filename handling improvements
+
 
 ### Networking (*Roberto and Thomas*)
 * work on moving SR-IOV out of 'experimental' status
