@@ -14,10 +14,15 @@
 ✅ ❌
 
 ❌ **Chris**: Talk about scoping for future work at next Design Meeting
+
 ✅ **Caroline**: Shadow QA for April release? Ask QA Captain
+
 ✅ **Team**: Document process for r2 releases (in Confluence)
+
 ❌ **Caroline**: Communicate with Sergey and Kinara about how we may be able to improve the KDM branch process
+
 ❌ **Team**: When QA'ing docs PRs - if there are actionable steps in the documentation, the new expectation is that the person approving the docs PR will run through those actionable steps themselves before approving
+
 ✅ **Caroline**: start posting regular updates in a Slack channel to notify all teams about code freeze, release updates, and release dates
 
 
@@ -66,8 +71,9 @@
 - **QA Team**: revamp the install-script testing process
 - **Caroline**: Talk to William about ARM64 implementation
 - **Chris**: Talk about future work in next design discussion
-- **Caroline**
+- **Caroline**: Talk to Sergey and Kinara about KDM process changes
 - **Team**: Subscribe to image-build repos for updatecli/dependabot PRs
+- **Team**: When QA'ing docs PRs - if there are actionable steps in the documentation, the new expectation is that the person approving the docs PR will run through those actionable steps themselves before approving
 
 
 #### Upcoming Releases (k3s)
