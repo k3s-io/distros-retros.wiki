@@ -24,8 +24,9 @@
 ## Retrospective
 
 ### What did we do well?
+
 - New minors are going out pretty easy. rc1 (rke2) and rc2 (k3s) is a win.
-- 
+- Code reviews, I had a ton of them and they didn't sit longer than a day or two, I appreciate this.
 
 ### What should we have done better?
 
@@ -38,8 +39,8 @@
 
 ### What would you like to see in future iterations? 
 
-- 
-
+- A clear eta for thawed dates similar to our frozen dates, or an easy to find place which clearly states our status
+- Dependabot needs to assign our group to PRs it generates
 
 #### ⭐️ Shoutouts ⭐️
 
