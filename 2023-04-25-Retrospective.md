@@ -86,7 +86,8 @@
 * 
 
 ### Networking (*Roberto and Thomas*)
-* 
+* removing experimental status for sriov: hardware not available yet and it will most likely be handled by Edge BU
+
 
 ### QA (*Max*)
 * 
