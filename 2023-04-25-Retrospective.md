@@ -24,7 +24,7 @@
 ## Retrospective
 
 ### What did we do well?
-
+- New minors are going out pretty easy. rc1 (rke2) and rc2 (k3s) is a win.
 - 
 
 ### What should we have done better?
