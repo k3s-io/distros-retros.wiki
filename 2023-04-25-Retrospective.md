@@ -83,8 +83,8 @@
 ### Customer Requests/Escalations (*Brad*)
 * LTSS
 
-### Testing and Docs (*Derek*)
-* 
+### Testing and Docs (*Derek and Ian*)
+* Expanding integration test coverage
 
 ### Networking (*Roberto and Thomas*)
 * removing experimental status for sriov: hardware not available yet and it will most likely be handled by Edge BU
