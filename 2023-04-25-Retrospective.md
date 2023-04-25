@@ -35,7 +35,7 @@
 
 ### What processes need to change?
 
-- 
+- How we handle KDM tracking issues (e.g. https://github.com/rancher/rancher/issues/41066)
 
 ### What would you like to see in future iterations? 
 
