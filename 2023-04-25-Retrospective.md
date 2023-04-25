@@ -27,6 +27,7 @@
 
 - New minors are going out pretty easy. rc1 (rke2) and rc2 (k3s) is a win.
 - Code reviews, I had a ton of them and they didn't sit longer than a day or two, I appreciate this.
+- We have a great/helpful onboarding documentation - Appreciate this as a new hire.
 
 ### What should we have done better?
 
