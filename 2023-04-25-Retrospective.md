@@ -41,6 +41,7 @@
 
 - A clear eta for thawed dates similar to our frozen dates, or an easy to find place which clearly states our status
 - Dependabot needs to assign our group to PRs it generates
+- RKE2-on-arm64 :)
 
 #### ⭐️ Shoutouts ⭐️
 
