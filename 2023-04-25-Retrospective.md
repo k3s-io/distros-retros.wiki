@@ -43,7 +43,7 @@
 
 #### ⭐️ Shoutouts ⭐️
 
-⭐️ 
+⭐️ Johnatas for getting his first PR merged
 
 ### Next Steps
 
@@ -75,7 +75,9 @@
 #### Goals this sprint
 
 ### Tooling (*Brian*)
-* 
+* Extend and enhance the k3s release tooling
+* Prepare ECM Distro Tools demo 
+* Continue work on OpDom to be used for releases in June
 
 ### Customer Requests/Escalations (*Brad*)
 * LTSS
