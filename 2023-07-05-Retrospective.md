@@ -1,0 +1,98 @@
+# 2023-07-05 Retrospective
+
+### Agenda
+
+1. Go over previous action items and update accordingly. 
+2. Give the team a few minutes to provide any input on the four(4) panel questions.
+3. Go over the four(4) panel questions with the team
+
+### Date: 07-05-2023
+### Participants:
+
+
+### Previous Action Items:
+✅ ❌
+
+**QA Team**: revamp the install-script testing process
+
+**Caroline**: Talk to William about ARM64 implementation
+
+**Chris**: Talk about future work in next design discussion
+
+**Caroline**: Talk to Sergey and Kinara about KDM process changes
+
+**Team**: Subscribe to image-build repos for updatecli/dependabot PRs
+
+**Team**: When QA'ing docs PRs - if there are actionable steps in the documentation, the new expectation is that the person approving the docs PR will run through those actionable steps themselves before approving
+
+
+## Retrospective
+
+### What did we do well?
+
+- 
+
+### What should we have done better?
+
+-  Backports! (lets talk about them :) )
+
+### What processes need to change?
+
+- 
+
+### What would you like to see in future iterations? 
+
+- 
+ 
+
+#### ⭐️ Shoutouts ⭐️
+
+⭐️ 
+
+
+### Next Steps
+
+- 
+
+
+#### Upcoming Releases (k3s)
+
+|                 | Code Freeze | Release Date | Release Captain | QA Automation Captain | QA Release Captain |
+|:---------------:|:-----------:|:------------:|:---------------:|:---------------------:|:------------------:|
+| v1.24.16+k3s1   | 7/07/23     |  7/20/23     |           |               |                 |
+| v1.25.12+k3s1   | 7/07/23     |  7/20/23     |           |               |                 |
+| v1.26.7+k3s1    | 7/07/23     |  7/20/23     |           |               |                 |
+| v1.27.4+k3s1    | 7/07/23     |  7/20/23     |           |               |                 |
+
+
+
+#### Upcoming Releases (rke2)
+
+|                 | Code Freeze | Release Date | Release Captain | QA Automation Captain | QA Release Captain |
+|:---------------:|:-----------:|:------------:|:---------------:|:---------------------:|:------------------:|
+| v1.24.16+rke2r1 | 7/07/23     |  7/21/23     |           |               |                 |
+| v1.25.12+rke2r1 | 7/07/23     |  7/21/23     |           |               |                 |
+| v1.26.7+rke2r1  | 7/07/23     |  7/21/23     |           |               |                 |
+| v1.27.4+rke2r1  | 7/07/23     |  7/21/23     |           |               |                 |
+
+
+
+#### Goals this sprint
+
+### Tooling (*Brian*)
+* 
+
+### Customer Requests/Escalations (*Brad*)
+* 
+
+### Testing and Docs (*Derek and Ian*)
+* 
+
+### Networking (*Roberto and Thomas*)
+* 
+
+### QA (*Shylaja*)
+* 
+
+
+## Issues bumped from previous releases
