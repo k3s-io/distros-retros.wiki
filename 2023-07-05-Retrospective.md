@@ -88,8 +88,10 @@
 ### Testing and Docs (*Derek and Ian*)
 * 
 
-### Networking (*Roberto and Thomas*)
-* 
+### Networking (*Roberto, Manuel and Thomas*)
+* RKE2 `windows-bgp` support
+* CNI update for RKE2
+* Tailscale support (K3s)
 
 ### QA (*Shylaja*)
 * 
