@@ -31,6 +31,7 @@
 ### What did we do well?
 
 - No R2 releases in several months
+- K3s went under 100 issues (back up now)
 
 ### What should we have done better?
 
