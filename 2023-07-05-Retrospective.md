@@ -30,7 +30,7 @@
 
 ### What did we do well?
 
-- 
+- No R2 releases in several months
 
 ### What should we have done better?
 
