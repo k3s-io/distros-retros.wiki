@@ -94,7 +94,8 @@
 * Tailscale support (K3s)
 
 ### QA (*Shylaja*)
-* 
+* Start using the new test framework and identify usability and improvements around it.
+* Add references to docs while validating issues to help users as well as fill any gaps.
 
 
 ## Issues bumped from previous releases
