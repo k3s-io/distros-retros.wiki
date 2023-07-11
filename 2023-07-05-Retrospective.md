@@ -80,7 +80,10 @@
 #### Goals this sprint
 
 ### Tooling (*Brian*)
-* 
+
+* Backport tool: add cherry pick functionality
+* OpDom work: Make ready for alpha release and use for releases next month
+* Extend CLI tooling and add additional automation
 
 ### Customer Requests/Escalations (*Brad*)
 * 
