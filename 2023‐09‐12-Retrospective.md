@@ -57,14 +57,23 @@
 #### ⭐️ Shoutouts ⭐️
 
 ⭐️ QA - Max and Shylaja for help with SeLinux issues!
+
 ⭐️ Bryan for his work on seLinux automation!
+
 ⭐️ Manuel for quick fix SRIOV issue to SRIOV nodes
+
 ⭐️ Whole QA team because everyone did such a good job at validations
+
 ⭐️ All devs to address regressions so quickly
+
 ⭐️ Release squad for all of their hardwork and progress on OpDom and distro-tools
+
 ⭐️ Max for taking time off and having the confidence to leave his team
+
 ⭐️ Chris for being a great manager and director!
+
 ⭐️ Max for setting everything up in Qase
+
 ⭐️ Shylaja for getting 1.28 conformance results submitted quickly
 
 
