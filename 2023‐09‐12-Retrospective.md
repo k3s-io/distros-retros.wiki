@@ -11,7 +11,7 @@
 ### Previous Action Items:
 ✅ ❌
 
-**QA Team**: revamp the install-script testing process
+**QA Team**: revamp the install-script testing process ✅
 
 **Caroline**: Create backport documentation on Confluence by next Design Discussion
 
@@ -45,10 +45,10 @@
 
 |                 | Code Freeze | Release Date | Release Captain | QA Automation Captain | QA Release Captain |
 |:---------------:|:-----------:|:------------:|:---------------:|:---------------------:|:------------------:|
-| v1.25.14+k3s1   | 9/08/23     |  9/21/23     |        |              |         |
-| v1.26.9+k3s1    | 9/08/23     |  9/21/23     |        |              |         |
-| v1.27.6+k3s1    | 9/08/23     |  9/21/23     |        |              |         |
-| v1.28.2+k3s1    | 9/08/23     |  9/21/23     |        |              |         |
+| v1.25.14+k3s1   | 9/08/23     |  9/21/23     |        |  Esteban            |  ERYN       |
+| v1.26.9+k3s1    | 9/08/23     |  9/21/23     |        |  Esteban      |   ERYN   |
+| v1.27.6+k3s1    | 9/08/23     |  9/21/23     |        |   Esteban   |   ERYN   |
+| v1.28.2+k3s1    | 9/08/23     |  9/21/23     |        |   Esteban |  ERYN   |
 
 
 
@@ -56,10 +56,10 @@
 
 |                 | Code Freeze | Release Date | Release Captain | QA Automation Captain | QA Release Captain |
 |:---------------:|:-----------:|:------------:|:---------------:|:---------------------:|:------------------:|
-| v1.25.14+rke2r1   | 9/08/23     |  9/21/23     |        |              |         |
-| v1.26.9+rke2r1    | 9/08/23     |  9/21/23     |        |              |         |
-| v1.27.6+rke2r1    | 9/08/23     |  9/21/23     |        |              |         |
-| v1.28.2+rke2r1    | 9/08/23     |  9/21/23     |        |              |         |
+| v1.25.14+rke2r1   | 9/08/23     |  9/21/23     |        | Esteban             |  ERYN   |
+| v1.26.9+rke2r1    | 9/08/23     |  9/21/23     |        | Esteban             |  ERYN   |
+| v1.27.6+rke2r1    | 9/08/23     |  9/21/23     |        | Esteban             |  ERYN   |
+| v1.28.2+rke2r1    | 9/08/23     |  9/21/23     |        | Esteban             |  ERYN   |
 
 
 
@@ -82,7 +82,8 @@
 *
 
 ### QA (*Max*)
-* 
+* Get releases completely validated and shipped by September 20th for both k3s and rke2
+* Add new Jenkins jobs for each test package to speed up release testing
 
 ### Terraform (*Matt*)
 * Hardening modules: SLES, RHEL
