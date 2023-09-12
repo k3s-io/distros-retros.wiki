@@ -59,10 +59,10 @@
 
 |                 | Code Freeze | Release Date | Release Captain | QA Automation Captain | QA Release Captain |
 |:---------------:|:-----------:|:------------:|:---------------:|:---------------------:|:------------------:|
-| v1.25.14+rke2r1   | 9/08/23     |  9/21/23     |        | Esteban             |  ERYN   |
-| v1.26.9+rke2r1    | 9/08/23     |  9/21/23     |        | Esteban             |  ERYN   |
-| v1.27.6+rke2r1    | 9/08/23     |  9/21/23     |        | Esteban             |  ERYN   |
-| v1.28.2+rke2r1    | 9/08/23     |  9/21/23     |        | Esteban             |  ERYN   |
+| v1.25.14+rke2r1   | 9/08/23     |  9/21/23     | Brooks | Esteban             |  ERYN   |
+| v1.26.9+rke2r1    | 9/08/23     |  9/21/23     | Brooks | Esteban             |  ERYN   |
+| v1.27.6+rke2r1    | 9/08/23     |  9/21/23     | Brooks | Esteban             |  ERYN   |
+| v1.28.2+rke2r1    | 9/08/23     |  9/21/23     | Brooks | Esteban             |  ERYN   |
 
 
 
