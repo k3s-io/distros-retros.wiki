@@ -81,7 +81,7 @@
 ### Networking (*Roberto, Manuel and Thomas*)
 *
 
-### QA (*Shylaja*)
+### QA (*Max*)
 * 
 
 ### Terraform (*Matt*)
