@@ -80,9 +80,13 @@
 ### Next Steps
 
 **Team**: Check for disconjunction between RKE2 and K3s docs and fix
+
 **QA Team**: Add the KDM issue validations to the release captain checklist
+
 **Caroline**: Create an issue for KDM CI improvement
+
 **Caroline**: Start adding KDM release date to release channels
+
 **Caroline**: Bring up KDM branch changes in sync-up meeting with Sergey/RKE1 team
 
 #### Upcoming Releases (k3s)
