@@ -66,8 +66,9 @@
 #### Goals this sprint
 
 ### Tooling (*Brian*)
-
-
+* Use OpDom for RKE2 release
+* Complete most of the high priority items for Rancher release
+* Work towards using OpDom for k3s release for next upstream release.
 
 ### Customer Requests/Escalations (*Brad*)
 * 
