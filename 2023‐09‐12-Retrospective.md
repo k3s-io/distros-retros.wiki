@@ -22,8 +22,11 @@
 
 ### What did we do well?
 
+* Caught regressions before being released to users!
 
 ### What should we have done better?
+
+
 
 
 ### What processes need to change?
