@@ -83,5 +83,14 @@
 ### QA (*Shylaja*)
 * 
 
+### Terraform (*Matt*)
+* Hardening modules: SLES, RHEL
+* Imaging Module: AWS
+* Clustering module: AWS
+* Server module: Azure
+* Access module: Azure
+* Node module: Azure
+* Cluster module: Azure
+* Imaging module: Azure
 
 ## Issues bumped from previous releases
