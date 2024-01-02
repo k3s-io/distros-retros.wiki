@@ -86,34 +86,21 @@
 #### Goals this sprint
 
 ### Tooling (*Brian*)
-* Use OpDom for RKE2 release
-* Complete most of the high priority items for Rancher release
-* Work towards using OpDom for k3s release for next upstream release.
+*
 
 ### Customer Requests/Escalations (*Brad*)
-* Server token rotation
-* etcd metadata stuff
+* 
 
-
-### Testing and Docs (*Derek and Ian*)
-* RKE2/K3s docs parity updates
-
+### Testing and Docs (*Derek*)
+* 
 
 ### Networking (*Roberto, Manuel and Thomas*)
 *
 
 ### QA (*Max*)
-* Get releases completely validated and shipped by September 20th for both k3s and rke2
-* Add new Jenkins jobs for each test package to speed up release testing
+*
 
 ### Terraform (*Matt*)
-* Hardening modules: SLES, RHEL
-* Imaging Module: AWS
-* Clustering module: AWS
-* Server module: Azure
-* Access module: Azure
-* Node module: Azure
-* Cluster module: Azure
-* Imaging module: Azure
+* 
 
 ## Issues bumped from previous releases
