@@ -29,12 +29,18 @@
 
 
 ### What should we have done better?
-*
+* Clarify CI failure process (what failures do we tolerate and/or ignore?)
+* Which PRs need only one reviewer vs 2 or more?
 
 
 ### What processes need to change?
+* Github PRs should reset the approvals on a PR if new commits are added forcing the PR submitter to get 2 reviews of the final changes
 
-*
+* Github should be configured to prevent merging on PRs that don't have 2 reviews and only have a special override to do so by EM
+
+* Github should ignore approvals from anyone who has committed to the PR (ie self approval)
+
+* Regardless of there are 2 reviews on a PR anyone who comments/requested changes needs to approve validating their requested changes have been satisfied
 
 
 ### What would you like to see in future iterations? 
