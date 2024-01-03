@@ -25,7 +25,9 @@
 ## Retrospective
 
 ### What did we do well?
-*
+* Lots of smooth releases despite CI issues
+* New minor out quickly
+* Good control over work intake for the holiday period
 
 
 ### What should we have done better?
