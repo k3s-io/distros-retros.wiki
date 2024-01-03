@@ -32,7 +32,9 @@
 
 ### What should we have done better?
 * Clarify CI failure process (what failures do we tolerate and/or ignore?)
-* Which PRs need only one reviewer vs 2 or more?
+* Which PRs need only one reviewer vs 2 or more?  
+  https://github.com/k3s-io/k3s/blob/master/CONTRIBUTING.md#reviewing-addressing-feedback-and-merging
+  > Generally, pull requests need two approvals from maintainers to be merged. One exception to this is when a PR is simply a "pull through" that is just updating a dependency from other Rancher-managed vendor packages or any minor third-party vendor update. In this case, only one approval is needed.
 
 
 ### What processes need to change?
