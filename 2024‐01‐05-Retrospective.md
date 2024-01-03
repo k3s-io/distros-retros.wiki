@@ -95,7 +95,11 @@
 *
 
 ### Customer Requests/Escalations (*Brad*)
-* 
+* Modern containerd config structure
+* Embedded registry mirror support
+* Additional small fixes to etcd snapshots and member lifecycle tracking
+* Figure out what's going on with static pods (if not fixed in January patches)
+
 
 ### Testing and Docs (*Derek*)
 * 
