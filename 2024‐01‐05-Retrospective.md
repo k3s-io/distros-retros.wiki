@@ -40,9 +40,11 @@
 
 
 ### What processes need to change?
-* Github PRs should reset the approvals on a PR if new commits are added forcing the PR submitter to get 2 reviews of the final changes
+* Github PRs should reset the approvals on a PR if new commits are added forcing the PR submitter to get 2 reviews of the final changes 
 
-* Github should be configured to prevent merging on PRs that don't have 2 reviews and only have a special override to do so by EM
+
+* Github should be configured to prevent merging on PRs that don't have 2 reviews and only have a special override to do so by EM  
+  * GH is set to require 1 approval because not all PRs require 2.
 
 * Github should ignore approvals from anyone who has committed to the PR (ie self approval)
 
