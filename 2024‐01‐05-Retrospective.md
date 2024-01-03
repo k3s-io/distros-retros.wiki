@@ -36,7 +36,7 @@
   https://github.com/k3s-io/k3s/blob/master/CONTRIBUTING.md#reviewing-addressing-feedback-and-merging
   > Generally, pull requests need two approvals from maintainers to be merged. One exception to this is when a PR is simply a "pull through" that is just updating a dependency from other Rancher-managed vendor packages or any minor third-party vendor update. In this case, only one approval is needed.
   
-  We also at some point agreed that we only need one approval for backports, but I'm not sure we documented this anywhere. We don't have an docs on contributing to RKE2 that cover any aspect of this process.
+  *We also at some point agreed that we only need one approval for backports, but I'm not sure we documented this anywhere. The public docs for this are only in the k3s repo; we don't have an docs on contributing to RKE2 that cover any aspect of this process.*
 
 
 ### What processes need to change?
@@ -44,7 +44,7 @@
 
 
 * Github should be configured to prevent merging on PRs that don't have 2 reviews and only have a special override to do so by EM  
-  * GH is set to require 1 approval because not all PRs require 2.
+  *GH is set to require 1 approval because not all PRs require 2. If we're going to require 2 for all this should be agreed upon as a team.*
 
 * Github should ignore approvals from anyone who has committed to the PR (ie self approval)
 
