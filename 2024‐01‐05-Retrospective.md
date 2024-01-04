@@ -116,6 +116,7 @@
 * RKE2-flannel and windows (https://github.com/rancher/rke2/pull/5145)
 * CNI update
 * CNI image-build update automation
+* Cilium ARM64
 
 ### QA (*Max*)
 *
