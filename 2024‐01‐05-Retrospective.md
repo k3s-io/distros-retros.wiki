@@ -115,7 +115,7 @@
 ### Networking (*Roberto, Manuel and Thomas*)
 * RKE2-flannel and windows (https://github.com/rancher/rke2/pull/5145)
 * CNI update
-* Image-build automation
+* CNI image-build update automation
 
 ### QA (*Max*)
 *
