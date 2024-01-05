@@ -41,10 +41,10 @@
 
 * Which PRs need only one reviewer vs 2 or more?  
   https://github.com/k3s-io/k3s/blob/master/CONTRIBUTING.md#reviewing-addressing-feedback-and-merging
-  > Generally, pull requests need two approvals from maintainers to be merged. One exception to this is when a PR is simply a "pull through" that is just updating a dependency from other Rancher-managed vendor packages or any minor third-party vendor update. In this case, only one approval is needed.
-  > We also at some point agreed that we only need one approval for backports, but I'm not sure we documented this anywhere. The public docs for this are only in the k3s repo; we don't have an docs on contributing to RKE2 that cover any aspect of this process.*
-  > golang bumps, packaged component bumps, and backports
-  > two reviews on version bumps
+  - Generally, pull requests need two approvals from maintainers to be merged. One exception to this is when a PR is simply a "pull through" that is just updating a dependency from other Rancher-managed vendor packages or any minor third-party vendor update. In this case, only one approval is needed.
+  - We also at some point agreed that we only need one approval for backports, but I'm not sure we documented this anywhere. The public docs for this are only in the k3s repo; we don't have an docs on contributing to RKE2 that cover any aspect of this process.*
+  - golang bumps, packaged component bumps, and backports
+  - two reviews on version bumps
 
 * Filling out validation steps on the PR (issue is preferable). Mostly important for newer or more complicated features, and just need the smoketest scenario.
   
