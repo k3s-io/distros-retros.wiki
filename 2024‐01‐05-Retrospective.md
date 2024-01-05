@@ -38,6 +38,8 @@
   
   *We also at some point agreed that we only need one approval for backports, but I'm not sure we documented this anywhere. The public docs for this are only in the k3s repo; we don't have an docs on contributing to RKE2 that cover any aspect of this process.*
 
+* Filling out validation steps on the PR. Mostly important for newer or more complicated features, and just need the smoketest scenario.
+  *Is it more painful to fill this out, or for QA to ping the dev with questions when stuck? If the latter, filling this out with a simple scenario should help to reduce the pings.*
 
 ### What processes need to change?
 * Github PRs should reset the approvals on a PR if new commits are added forcing the PR submitter to get 2 reviews of the final changes 
@@ -54,6 +56,7 @@
 ### What would you like to see in future iterations? 
 
 **New:**
+* Take a few minutes during standup to look at project boards -- talk about what is being worked on and what's in the queue both for dev and qa to see where we are with completing everything for a release.
 
 
 **Previously:**
@@ -68,7 +71,8 @@
 
 #### ⭐️ Shoutouts ⭐️
 
-⭐️
+⭐️ Shylaja for great captaining on December releases and getting conformance submitted for v1.29 before any other real k8s distros! 
+⭐️ Full team for getting December releases out, including a new minor, quickly and with high quality during the holiday lull.
 
 
 ### Next Steps
@@ -79,10 +83,10 @@
 
 |                 | Code Freeze | Release Date | Release Captain | QA Automation Captain | QA Release Captain |
 |:---------------:|:-----------:|:------------:|:---------------:|:---------------------:|:------------------:|
-| v1.26.13+k3s1   | 01/12/24     |  01/25/24     |        |             |        |
-| v1.27.10+k3s1   | 01/12/24     |  01/25/24     |        |             |        |
-| v1.28.6+k3s1   | 01/12/24     |  01/25/24     |        |             |        |
-| v1.29.1+k3s1   | 01/12/24     |  01/25/24     |        |             |        |
+| v1.26.13+k3s1   | 01/12/24     |  01/25/24     |        |    Shylaja         |   Justin   |
+| v1.27.10+k3s1   | 01/12/24     |  01/25/24     |        |  Shylaja     |  Justin |
+| v1.28.6+k3s1   | 01/12/24     |  01/25/24     |        |    Shylaja    |  Justin   |
+| v1.29.1+k3s1   | 01/12/24     |  01/25/24     |        |   Shylaja    | Justin  |
 
 
 
@@ -90,10 +94,10 @@
 
 |                 | Code Freeze | Release Date | Release Captain | QA Automation Captain | QA Release Captain |
 |:---------------:|:-----------:|:------------:|:---------------:|:---------------------:|:------------------:|
-| v1.26.13+rke2r1   | 01/12/24     |  01/25/24     |      |             |        |
-| v1.27.10+rke2r1   | 01/12/24     |  01/25/24     |      |             |        |
-| v1.28.6+rke2r1   | 01/12/24     |  01/25/24     |      |             |        |
-| v1.29.1+rke2r1   | 01/12/24     |  01/25/24     |      |             |        |
+| v1.26.13+rke2r1   | 01/12/24     |  01/25/24     |      |    Shylaja   |  Justin |
+| v1.27.10+rke2r1   | 01/12/24     |  01/25/24     |      |   Shylaja   | Justin  |
+| v1.28.6+rke2r1   | 01/12/24     |  01/25/24     |      |   Shylaja | Justin  |
+| v1.29.1+rke2r1   | 01/12/24     |  01/25/24     |      |   Shylaja   |  Justin |
 
 
 
@@ -119,7 +123,8 @@
 * Cilium ARM64
 
 ### QA (*Max*)
-*
+* Final approval and merge of dualstack/ipv6 automation
+* Validate all the things in a timely manner -- this is a bigger release since Dec. was light so mostly focused on issue validation this time around.
 
 ### Terraform (*Matt*)
 * 
