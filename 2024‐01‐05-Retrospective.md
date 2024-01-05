@@ -39,6 +39,7 @@
   *We also at some point agreed that we only need one approval for backports, but I'm not sure we documented this anywhere. The public docs for this are only in the k3s repo; we don't have an docs on contributing to RKE2 that cover any aspect of this process.*
 
 * Filling out validation steps on the PR. Mostly important for newer or more complicated features, and just need the smoketest scenario.
+  
   *Is it more painful to fill this out, or for QA to ping the dev with questions when stuck? If the latter, filling this out with a simple scenario should help to reduce the pings.*
 
 ### What processes need to change?
