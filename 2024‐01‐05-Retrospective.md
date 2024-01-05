@@ -128,6 +128,6 @@
 * Validate all the things in a timely manner -- this is a bigger release since Dec. was light so mostly focused on issue validation this time around.
 
 ### Terraform (*Matt*)
-* 
+* Demo live example, showing how CI can securely run terraform without external resources
 
 ## Issues bumped from previous releases
