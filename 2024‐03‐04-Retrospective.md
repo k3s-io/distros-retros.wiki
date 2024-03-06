@@ -11,7 +11,7 @@
 ### Previous Action Items:
 ✅ ❌
 
-**QA Team**: Add the KDM issue validations to the release captain checklist
+**QA Team**: Add the KDM issue validations to the release captain checklist 
 
 **Caroline**: Check on Jake's PR that handles KDM CI improvement and add issue
 
@@ -60,7 +60,7 @@
 
 #### ⭐️ Shoutouts ⭐️
 
-⭐️ 
+⭐️ Shylaja for numerous issues found during testing and very thorough validations and debugging
 
 
 ### Next Steps
@@ -82,10 +82,10 @@
 
 |                 | Code Freeze | Release Date | Release Captain | QA Automation Captain | QA Release Captain |
 |:---------------:|:-----------:|:------------:|:---------------:|:---------------------:|:------------------:|
-| v1.26.15+rke2r1?| 03/08/24     |  03/21/24   |                 |           |                  |
-| v1.27.12+rke2r1 | 03/08/24     |  03/21/24   |                 |           |                  |
-| v1.28.8+rke2r1  | 03/08/24     |  03/21/24   |                 |           |                  |
-| v1.29.3+rke2r1  | 03/08/24     |  03/21/24   |                 |           |                  |
+| v1.26.15+rke2r1?| 03/08/24     |  03/21/24   |                 |   Fran    |   ERYN               |
+| v1.27.12+rke2r1 | 03/08/24     |  03/21/24   |                 |   Fran    |   ERYN            |
+| v1.28.8+rke2r1  | 03/08/24     |  03/21/24   |                 |   Fran    |   ERYN          |
+| v1.29.3+rke2r1  | 03/08/24     |  03/21/24   |                 |   Fran    |   ERYN         |
 
 
 
@@ -104,7 +104,10 @@
 * 
 
 ### QA (*Max*)
-*
+* RKE1 --> RKE2 migration using Velero
+* vSphere validations (rke2)
+* Get patch releases out 
+* Add some automation (cluster-reset, node upgrade via replacement)
 
 ### Terraform (*Matt*)
 * 
