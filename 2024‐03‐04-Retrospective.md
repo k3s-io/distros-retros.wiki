@@ -32,12 +32,12 @@
 
 ### What did we do well?
 
-*
+* KDM testing caught something
 
 
 ### What should we have done better?
 
-* 
+* Our own testing should have caught this
 
 ### What processes need to change?
 
